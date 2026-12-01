@@ -92,7 +92,10 @@ nav a:hover {
 
 #div2 img {
     max-height: 200px;
-    max-width: fit-content;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    display: block;
     margin-right: 80px;
     margin-top: 50px;
     background-color: var(--accent);
